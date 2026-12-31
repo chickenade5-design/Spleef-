@@ -16,8 +16,15 @@ I wanted to give people a genuine game. I'm a really new scripter, so this is al
 - Teams
 
 ## How to run it
-1. Download `Spleef.rbxl` from this repo.
-2. Open it in Roblox Studio and press Play.
+You need a Windows or Mac computer and a free Roblox account.
+
+1. **Make a Roblox account:** go to roblox.com, sign up and follow the steps. Skip this if you already have one.
+2. **Get Roblox Studio:** download it from create.roblox.com, install it, then log in with your Roblox account.
+3. **Download the game:** click `Spleef.rbxl` in this repo, then click the download button.
+4. **Open it:** in Roblox Studio, go to File > Open from File and pick `Spleef.rbxl`.
+5. **Play:** press the blue Play button at the top.
+
+**Controls:** WASD to move, Space to jump. Step on the tiles and don't fall!
 
 To test saving, publish your own copy, then turn on Enable Studio Access to API Services in Experience Settings > Security.
 
